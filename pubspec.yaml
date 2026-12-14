@@ -36,7 +36,7 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: 2.0.0
   flutter_secure_storage: 11.2.0
-  http: 1.6.0
+  http: 1.7.0
   provider: 6.1.5
   url_launcher: 6.3.3
   flutter_svg: 2.5.1
