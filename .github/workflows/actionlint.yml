@@ -6,4 +6,4 @@ on:
 
 jobs:
   run:
-    uses: RubberDuckCrew/.github/.github/workflows/action-actionlint.yml@32641492f6cfbc78734b6adea229ec431fd51c9e # v3.1.0
+    uses: RubberDuckCrew/.github/.github/workflows/action-actionlint.yml@832355d8f523e42c6218321391c89c5801ffbccb # v3.1.1
