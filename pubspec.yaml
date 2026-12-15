@@ -37,7 +37,7 @@ dependencies:
   cupertino_icons: 2.0.0
   flutter_secure_storage: 11.2.0
   http: 1.7.0
-  provider: 6.1.5
+  provider: 6.1.6
   url_launcher: 6.3.3
   flutter_svg: 2.6.0
   shared_preferences: 2.5.6
