@@ -3,9 +3,7 @@ import "dart:async";
 import "package:gitdone/core/utils/logger/default_logger.dart";
 import "package:gitdone/core/utils/logger/logger_module.dart";
 
-/// Enum representing different logging levels specified in the gitdone Wiki.
-///
-/// See: https://github.com/RubberDuckCrew/gitdone/wiki/Logging-in-Flutter-using-developer-Package#suggested-log-levels
+/// Enum representing the different logging levels.
 enum LogLevel {
   /// **Finest**
   ///

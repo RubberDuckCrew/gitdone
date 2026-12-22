@@ -3,14 +3,12 @@
   <br><br>
   <a href="https://github.com/RubberDuckCrew/gitdone/releases" target="_blank">
     <img alt="GitHub Release" src="https://img.shields.io/github/v/release/RubberDuckCrew/gitdone?include_prereleases&style=flat-square&color=red&label=Release"></a>
-  <a href="https://gitdone.pages.dev/download/">
+  <a href="https://github.com/RubberDuckCrew/gitdone/releases">
     <img alt="GitHub Downloads (all assets, all releases)" src="https://img.shields.io/github/downloads/RubberDuckCrew/gitdone/total?style=flat-square&color=yellow&label=Downloads"></a>
   <a href="https://github.com/RubberDuckCrew/gitdone/actions/workflows/test-build-release.yml" target="_blank">
     <img alt="GitHub Pipeline" src="https://img.shields.io/github/actions/workflow/status/RubberDuckCrew/gitdone/test-build-release.yml?style=flat-square&label=Test%20%26%20Build"></a>
-  <a href="https://gitdone.pages.dev/" target="_blank">
-    <img alt="Documentation" src="https://img.shields.io/badge/Documentation-gitdone.pages.dev-blue?style=flat-square"></a>
   <br><br>
-  <a href="https://gitdone.pages.dev/download/" target="_blank">
+  <a href="https://github.com/RubberDuckCrew/gitdone/releases" target="_blank">
     <img alt="Download" src="https://img.shields.io/badge/Download-FF6A00?style=for-the-badge" width="150"></a>
 </div>
 
@@ -20,7 +18,9 @@
 directly into GitHub issues. Stay organized and keep your development tasks in sync, right from your
 phone.
 
-For more information, visit the [GitDone Documentation](https://gitdone.pages.dev/).
+## 📥 Download
+
+Download the APK from the assets of the [latest release](https://github.com/RubberDuckCrew/gitdone/releases). If there are several, `arm64-v8a` is the right one for most devices. You can [verify the APK](docs/verify-apk.md) before you install it.
 
 ## 🚀 Features
 
@@ -40,17 +40,12 @@ See [open issues](https://github.com/RubberDuckCrew/gitdone/issues), [milestones
 
 We appreciate contributions of all kinds! You can:
 
--   [Report a bug](https://github.com/RubberDuckCrew/gitdone/issues/new?template=bug_report.md)
--   [Request a feature](https://github.com/RubberDuckCrew/gitdone/issues/new?template=feature_request.md)
+-   [Report a bug](https://github.com/RubberDuckCrew/gitdone/issues/new?template=bug-report.yml)
+-   [Request a feature](https://github.com/RubberDuckCrew/gitdone/issues/new?template=feature-request.yml)
 -   [Open a general issue](https://github.com/RubberDuckCrew/gitdone/issues/new/choose)
 -   [Submit a pull request](https://github.com/RubberDuckCrew/gitdone/compare)
--   Help with [documentation](https://gitdone.pages.dev/)
 
-To get started with development, see the [Development Guide](https://gitdone.pages.dev/development/).
-
--   Please follow our [Contributing Conventions](https://rubberduckcrew.pages.dev/contributing/conventions) to keep the codebase clean and consistent.
--   For setting up your local environment, check the [Local Setup Documentation](https://gitdone.pages.dev/development/setup).
--   For details on our CI/CD workflows, see the [CI/CD Guide](https://rubberduckcrew.pages.dev/development/ci-cd).
+Please follow our [contributing guide](https://github.com/RubberDuckCrew/.github/blob/main/.github/CONTRIBUTING.md). The [development guide](docs/development.md) explains how to set up the project.
 
 ### 👥 Contributors
 
