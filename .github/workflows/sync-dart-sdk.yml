@@ -8,8 +8,7 @@ on:
       - 'pubspec.yaml'
       - 'pubspec.lock'
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency:
   group: sync-dart-sdk-${{ github.head_ref }}
@@ -19,6 +18,8 @@ jobs:
   sync:
     name: Sync Dart SDK pin
     if: ${{ github.event.pull_request.head.repo.full_name == github.repository }}
+    permissions:
+      contents: write
     uses: RubberDuckCrew/flutter-workflow/.github/workflows/workflow-sync-dart-sdk.yml@73dc7dab10967c34ee08be2395a777ebe0cab936 # v1.4.0
     with:
       ref: ${{ github.event.pull_request.head.sha }}
