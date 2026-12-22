@@ -35,7 +35,7 @@ jobs:
 
   run:
     needs: lint-workflows
-    uses: RubberDuckCrew/flutter-workflow/.github/workflows/workflow-build.yml@73dc7dab10967c34ee08be2395a777ebe0cab936 # v1.4.0
+    uses: RubberDuckCrew/flutter-workflow/.github/workflows/workflow-build.yml@666af83aac2cd79a595b002f25e7ad384b048700 # v1.5.0
 
     permissions:
       contents: write
