@@ -1,9 +1,0 @@
-name: Actionlint
-
-on:
-  push:
-    paths: [.github/workflows/**]
-
-jobs:
-  run:
-    uses: RubberDuckCrew/.github/.github/workflows/action-actionlint.yml@86b2e49ab26d26776ab90f0e42252b61e74b6d0a # v4.0.0

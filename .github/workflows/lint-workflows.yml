@@ -1,0 +1,16 @@
+name: Lint workflows
+
+on:
+  pull_request:
+    paths: [.github/workflows/**]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  run:
+    uses: RubberDuckCrew/.github/.github/workflows/action-lint-workflows.yml@86b2e49ab26d26776ab90f0e42252b61e74b6d0a # v4.0.0
