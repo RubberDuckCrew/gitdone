@@ -22,6 +22,10 @@ on:
         required: false
         type: string
 
+concurrency:
+  group: ${{ github.workflow }}-caller-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   run:
     uses: RubberDuckCrew/flutter-workflow/.github/workflows/workflow-build.yml@73dc7dab10967c34ee08be2395a777ebe0cab936 # v1.4.0
