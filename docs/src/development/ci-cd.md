@@ -10,6 +10,7 @@ This workflow ensures that every change is validated and that releases are consi
 
 ### Workflow Steps
 
+-   **Workflow Linting:** Lints GitHub Actions workflows for errors, security issues and best practices.
 -   **Checkout & Setup:** Checks out the repository and sets up the required environment (e.g., Flutter, Dart, Node.js).
 -   **Dependency Installation:** Installs all necessary dependencies for both the Flutter app and any supporting scripts.
 -   **Testing:** Runs unit and widget tests to ensure code quality and correctness.
@@ -27,7 +28,6 @@ The build of the app is only triggered manually by adding the `⚗️ Request Bu
 
 In addition to the main `test-build-release.yml` workflow, there are several other workflows that handle specific tasks or processes within the project. These include:
 
--   **Workflow Linting:** Lints GitHub Actions workflows for errors, security issues and best practices.
 -   **Add Project:** Automates the process of adding new issues to our issue tracker.
 -   **Close Actions:** Automatic actions on issue and pull request closing.
 -   **Convention Checks:** Enforces coding standards and project conventions.
