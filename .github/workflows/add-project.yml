@@ -4,6 +4,8 @@ on:
   issues:
     types: [opened]
 
+permissions: {}
+
 jobs:
   run:
     uses: RubberDuckCrew/.github/.github/workflows/action-add-project.yml@86b2e49ab26d26776ab90f0e42252b61e74b6d0a # v4.0.0

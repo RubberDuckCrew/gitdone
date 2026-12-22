@@ -22,8 +22,19 @@ on:
         required: false
         type: string
 
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-caller-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
+  lint-workflows:
+    uses: RubberDuckCrew/.github/.github/workflows/action-lint-workflows.yml@86b2e49ab26d26776ab90f0e42252b61e74b6d0a # v4.0.0
+
   run:
+    needs: lint-workflows
     uses: RubberDuckCrew/flutter-workflow/.github/workflows/workflow-build.yml@73dc7dab10967c34ee08be2395a777ebe0cab936 # v1.4.0
 
     permissions:
