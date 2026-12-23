@@ -42,8 +42,3 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
-
-# Documentation artifacts
-node_modules/
-cache/
-dist/
