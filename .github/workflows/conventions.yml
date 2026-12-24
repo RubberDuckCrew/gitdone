@@ -6,7 +6,7 @@ on:
 
 jobs:
   run:
-    uses: RubberDuckCrew/.github/.github/workflows/action-conventions.yml@86b2e49ab26d26776ab90f0e42252b61e74b6d0a # v4.0.0
+    uses: RubberDuckCrew/.github/.github/workflows/action-conventions.yml@99b23915640dc755bc8595e4b874a021fac360f7 # v5.0.0
     permissions:
       issues: write
       pull-requests: write
