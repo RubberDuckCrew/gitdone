@@ -44,7 +44,7 @@ jobs:
     with:
       app-name: 'GitDone'
       working-directory: '.'
-      build-type: ${{ github.event.inputs.build-type || 'test' }}
+      build-type: ${{ github.event.inputs.build-type || (github.event_name == 'push' && 'build') || 'test' }}
       release-version: ${{ github.event.inputs.release-version || ''}}
       java-version: '21'
       bot-app-id: ${{ vars.RUBBERDUCKCREW_BOT_APP_ID }}
