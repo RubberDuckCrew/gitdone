@@ -34,7 +34,6 @@ jobs:
     uses: RubberDuckCrew/.github/.github/workflows/action-lint-workflows.yml@99b23915640dc755bc8595e4b874a021fac360f7 # v5.0.0
 
   run:
-    needs: lint-workflows
     uses: RubberDuckCrew/flutter-workflow/.github/workflows/workflow-build.yml@666af83aac2cd79a595b002f25e7ad384b048700 # v1.5.0
 
     permissions:
@@ -44,7 +43,7 @@ jobs:
     with:
       app-name: 'GitDone'
       working-directory: '.'
-      build-type: ${{ github.event.inputs.build-type || 'test' }}
+      build-type: ${{ github.event.inputs.build-type || (github.event_name == 'push' && 'build') || 'test' }}
       release-version: ${{ github.event.inputs.release-version || ''}}
       java-version: '21'
       bot-app-id: ${{ vars.RUBBERDUCKCREW_BOT_APP_ID }}
