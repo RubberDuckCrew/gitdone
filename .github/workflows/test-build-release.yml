@@ -34,7 +34,7 @@ jobs:
     uses: RubberDuckCrew/.github/.github/workflows/action-lint-workflows.yml@99b23915640dc755bc8595e4b874a021fac360f7 # v5.0.0
 
   run:
-    uses: RubberDuckCrew/flutter-workflow/.github/workflows/workflow-build.yml@666af83aac2cd79a595b002f25e7ad384b048700 # v1.5.0
+    uses: RubberDuckCrew/flutter-workflow/.github/workflows/workflow-build.yml@420138fd62759028900caf670370919156cf1bdc # v1.6.0
 
     permissions:
       contents: write
