@@ -337,10 +337,10 @@ packages:
     dependency: transitive
     description:
       name: hive_ce
-      sha256: "819e229ef6136ddd34709072b8d69a67613e81bee0c0cd4c48ef30804cad805a"
+      sha256: "2fbaf2aa90db1e02e1a4e302682586afe6b4125a8f0c6cbe12a318d686210ff2"
       url: "https://pub.dev"
     source: hosted
-    version: "2.26.2"
+    version: "2.28.0"
   hooks:
     dependency: transitive
     description:
@@ -377,10 +377,10 @@ packages:
     dependency: transitive
     description:
       name: isolate_channel
-      sha256: c79d7ac344e6f7cd2e42b006b920be990136a59aa763f15c3c490350907710a4
+      sha256: b4789e9dc22ac2bced23d03329ea990a4a3856479e8be6c550d9b6be36ee0870
       url: "https://pub.dev"
     source: hosted
-    version: "0.6.3"
+    version: "0.6.4"
   jni:
     dependency: transitive
     description:
@@ -641,10 +641,10 @@ packages:
     dependency: transitive
     description:
       name: petitparser
-      sha256: e26319313eacfffd9bd6050936e8f737348774320a1413df686c5568abfa14f8
+      sha256: c57b021ad4ce3cb6a3bb9b8d7dbd204b4d4326456c06557255dc11d454ed2db5
       url: "https://pub.dev"
     source: hosted
-    version: "7.3.0"
+    version: "7.4.0"
   platform:
     dependency: transitive
     description:
