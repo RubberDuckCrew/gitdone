@@ -31,7 +31,7 @@ concurrency:
 
 jobs:
   lint-workflows:
-    uses: RubberDuckCrew/.github/.github/workflows/action-lint-workflows.yml@99b23915640dc755bc8595e4b874a021fac360f7 # v5.0.0
+    uses: RubberDuckCrew/.github/.github/workflows/action-lint-workflows.yml@2de6d83670f1c45fd84f6dd1b2331929a883fef5 # v5.1.0
 
   run:
     uses: RubberDuckCrew/flutter-workflow/.github/workflows/workflow-build.yml@420138fd62759028900caf670370919156cf1bdc # v1.6.0
